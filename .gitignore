@@ -1,9 +1,16 @@
 # Terraform
+*.tf
+*.tf.json
+*.tfvars
+*.tfvars.json
 .terraform/
+.terraform.lock.hcl
 *.tfstate
 *.tfstate.*
-*.tfvars
 crash.log
+crash.*.log
 
 # Local output
 curated_output/
+curated/
+quarantine/

@@ -43,7 +43,7 @@ quarantine_df=staged_df.filter(~valid_condition).withColumn('quarantine_reason',
 
 if quarantine_df.count()>0:
     (
-        quarantine_df.coalesce(1).write.mode('overwrite').option('header',True).csv(args['QURANTINE_S3_PATH'])
+        quarantine_df.coalesce(1).write.mode('overwrite').option('header',True).csv(args['QUARANTINE_S3_PATH'])
     )
 
 window_spec=Window.partitionBy('order_id').orderBy(f.col('processed_timestamp').desc())

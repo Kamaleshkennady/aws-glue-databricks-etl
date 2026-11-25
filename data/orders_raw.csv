@@ -1,8 +1,8 @@
-"order_id,customer_id,order_date,product_name,amount,status"
-"ORD-1001,CUST-01,2026-11-23,Wireless Mouse,25.50,paid"
-"ORD-1001,CUST-01,2026-11-23,Wireless Mouse,25.50,PAID"
-"ORD-1002,CUST-02,2026-11-23,Mechanical Keyboard,89.99,  Paid "
-"ORD-1003,,2026-11-23,USB-C Hub,34.00,pending"
-"ORD-1004,CUST-03,2026-11-23,27-inch Monitor,-199.99,paid"
-"ORD-1005,CUST-04,2026-11-23,Laptop Stand,45.00,shipped"
-"ORD-1006,CUST-02,2026-11-23,Webcam 1080p,59.95,CANCELLED"
+order_id,customer_id,order_date,product_name,amount,status
+ORD-1001,CUST-01,2026-11-23,Wireless Mouse,25.50,paid
+ORD-1001,CUST-01,2026-11-23,Wireless Mouse,25.50,PAID
+ORD-1002,CUST-02,2026-11-23,Mechanical Keyboard,89.99,  Paid 
+ORD-1003,,2026-11-23,USB-C Hub,34.00,pending
+ORD-1004,CUST-03,2026-11-23,27-inch Monitor,-199.99,paid
+ORD-1005,CUST-04,2026-11-23,Laptop Stand,45.00,shipped
+ORD-1006,CUST-02,2026-11-23,Webcam 1080p,59.95,CANCELLED
