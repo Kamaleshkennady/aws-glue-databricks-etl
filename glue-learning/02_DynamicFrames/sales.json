@@ -1,0 +1,6 @@
+[
+    {"order_id": 101, "amount": 500},
+    {"order_id": 102, "amount": "750"},
+    {"order_id": 103, "amount": "UNKNOWN"},
+    {"order_id": 104, "amount": 900}
+  ]
