@@ -1,0 +1,5 @@
+emp_id,first_name,last_name,dept,salary,hire_date,ssn
+1,Asha,Rao,ENG,120000,2020-03-01,111-22-3333
+2,Ben,Cole,ENG,105000,2019-07-15,222-33-4444
+3,Chen,Li,OPS,80000,2021-11-30,333-44-5555
+4,Dia,Shah,HR,70000,2018-01-20,444-55-6666
