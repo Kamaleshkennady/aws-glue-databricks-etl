@@ -16,4 +16,4 @@ curated/
 quarantine/
 
 # python
-.pyc
+*.pyc
