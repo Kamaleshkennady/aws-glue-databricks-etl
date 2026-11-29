@@ -14,6 +14,7 @@ crash.*.log
 curated_output/
 curated/
 quarantine/
+tmp/
 
 # python
 *.pyc
