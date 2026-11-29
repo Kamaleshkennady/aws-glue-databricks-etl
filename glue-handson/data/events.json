@@ -1,0 +1,3 @@
+{"event_id":1,"user":{"id":"U1","name":"Asha"},"tags":["new","promo"],"items":[{"sku":"S1","qty":2},{"sku":"S2","qty":1}],"payload":"{\"device\":\"ios\",\"version\":\"1.2\"}"}
+{"event_id":2,"user":{"id":"U2","name":"Ben"},"tags":["repeat"],"items":[{"sku":"S1","qty":1}],"payload":"{\"device\":\"android\",\"version\":\"2.0\"}"}
+{"event_id":3,"user":{"id":"U3","name":"Chen"},"tags":[],"items":[],"payload":"{\"device\":\"web\",\"version\":\"3.1\"}"}
