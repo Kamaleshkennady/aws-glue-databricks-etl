@@ -15,6 +15,7 @@ curated_output/
 curated/
 quarantine/
 tmp/
+output/
 
 # python
 *.pyc

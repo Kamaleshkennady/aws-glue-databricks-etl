@@ -1,0 +1,5 @@
+{"ts":"2024-04-01T10:00:00","level":"INFO","service":"api","msg":"started"}
+{"ts":"2024-04-01T10:00:05","level":"WARN","service":"api","msg":"slow query"}
+{"ts":"2024-04-01T10:01:00","level":"ERROR","service":"db","msg":"timeout"}
+{"ts":"2024-04-01T10:02:10","level":"INFO","service":"web","msg":"GET /"}
+{"ts":"2024-04-01T10:03:00","level":"ERROR","service":"api","msg":"500 returned"}
