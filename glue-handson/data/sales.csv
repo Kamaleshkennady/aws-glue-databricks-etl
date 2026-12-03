@@ -1,0 +1,9 @@
+sale_id,region,product,units,price,sale_date
+1,EU,Keyboard,10,25.0,2024-02-01
+2,EU,Mouse,5,15.0,2024-02-01
+3,US,Keyboard,7,26.0,2024-02-02
+4,US,Monitor,2,180.0,2024-02-02
+5,APAC,Mouse,12,14.0,2024-02-03
+6,APAC,Keyboard,3,24.0,2024-02-03
+7,US,Mouse,9,15.5,2024-02-04
+8,EU,Monitor,1,190.0,2024-02-04

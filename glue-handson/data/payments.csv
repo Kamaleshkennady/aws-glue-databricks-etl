@@ -1,0 +1,6 @@
+payment_id,order_id,amount,method
+P1,1001,250.50,CARD
+P2,1002,N/A,Card
+P3,1003,99.99,UPI
+P4,1004,,cash
+P5,1005,500,  card

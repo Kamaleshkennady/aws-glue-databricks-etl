@@ -1,0 +1,9 @@
+event_id,user_id,event_type,event_date,duration_ms
+1,U1,view,2024-03-01,1200
+2,U2,click,2024-03-01,300
+3,U1,purchase,2024-03-01,5000
+4,U3,view,2024-03-02,900
+5,U2,view,2024-03-02,1500
+6,U4,click,2024-03-03,250
+7,U1,view,2024-03-03,800
+8,U3,purchase,2024-03-03,4200

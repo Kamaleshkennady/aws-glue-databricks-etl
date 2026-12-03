@@ -1,0 +1,5 @@
+{"sensor_id":"S1","temp":21.5,"humidity":40,"location":"lab","note":null}
+{"sensor_id":"S2","temp":29.0,"humidity":35,"location":"roof","note":null}
+{"sensor_id":"S3","temp":null,"humidity":55,"location":"lab","note":null}
+{"sensor_id":"S4","temp":31.2,"humidity":null,"location":"roof","note":null}
+{"sensor_id":"S5","temp":18.4,"humidity":60,"location":"basement","note":null}
